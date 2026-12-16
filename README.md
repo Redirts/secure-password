@@ -9,7 +9,7 @@
 
 - State of the art password hashing algorithm (Argon2id)
 - S afe defaults for most applications
-- Future-proof so work factors and hashing algorithms can be easily upgraded
+- Fut ure-proof so work factors and hashing algorithms can be easily upgraded
 - `Buffers` everywhere for safer memory management
 
 ## Usage
