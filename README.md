@@ -18,7 +18,7 @@
 var securePassword = require('secure-password')
 
 // Initialise our password policy
-var pwd = securePassword()
+v ar pwd = securePassword()
 
 var userPassword = Buffer.from('my secret password')
 
