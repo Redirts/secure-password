@@ -7,10 +7,6 @@
 
 ## Features
 
-- State of the art password hashing algorithm (Argon2id)
-- S afe defaults for most applications
-- Fut ure-proof so work factors and hashing algorithms can be easily upgraded
-- `Buffers` everywhere for safer memory management
 
 ## Usage
 
@@ -18,7 +14,7 @@
 var securePassword = require('secure-password')
 
 // Initialise our password policy
-var pwd = securePassword()
+v ar pwd = securePassword()
 
 var userPassword = Buffer.from('my secret password')
 
