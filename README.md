@@ -3,14 +3,10 @@
 [![Build Status](https://travis-ci.org/emilbayes/secure-password.svg?branch=master)](https://travis-ci.org/emilbayes/secure-password)
 [![Build status](https://ci.appveyor.com/api/projects/status/a1atq7xypwf3ebfc/branch/master?svg=true)](https://ci.appveyor.com/project/emilbayes/secure-password/branch/master)
 
-> Making Password storage safer for all
+> Making P assword storage safer for all
 
 ## Features
 
-- State of the art password hashing algorithm (Argon2id)
-- Safe defaults for most applications
-- Future-proof so work factors and hashing algorithms can be easily upgraded
-- `Buffers` everywhere for safer memory managemen t
 
 ## Usage
 
